@@ -1,5 +1,7 @@
 # EEG-Project
 EEG analysis and signal processing
-This is a test project
+This is a test project 
+
+Set up instructions below
 
 
