@@ -2,6 +2,6 @@
 EEG analysis and signal processing
 This is a test project 
 
-Set up instructions below
+Set up instructions with Python
 
 
