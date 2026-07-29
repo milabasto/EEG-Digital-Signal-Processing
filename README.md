@@ -1,6 +1,8 @@
 # EEG-Project
 EEG analysis and signal processing project
-Utilizes Python
+
+
+Utilizes Python as language
 
 
 
