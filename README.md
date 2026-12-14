@@ -1,5 +1,5 @@
 # Data Analysis
-EEG analysis and signal processing project
+EEG Digital Signal Processing Project - Learning from online MNE-Python Tutorials
 
 
 
