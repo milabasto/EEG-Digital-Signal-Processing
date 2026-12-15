@@ -53,7 +53,7 @@ If you see "Success! MNE installed" - you're done!
 
 ## Troubleshooting
 - **Command not found?** Make sure you're in the EEG-Project folder (type `pwd` to check)
-- **Still stuck?** Let me know the exact error message!
+
 
 ## Next Steps
 Once setup is complete, run:
