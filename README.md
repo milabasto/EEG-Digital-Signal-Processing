@@ -1,4 +1,4 @@
-# EEG Digital Signal Processing Project with Tutorial
+# EEG Digital Signal Processing Project
 
 My goal was to learn how preprocessing works in EEG data of brainwave recordings. Attached is my project:
 https://docs.google.com/presentation/d/1ofACyM2hPDrHVCqYxVyvKI8HHSWYTpWl1ueejXSIEMc/edit?slide=id.p#slide=id.p 
