@@ -7,6 +7,7 @@ This study was specifically related to Face Perception. N170 is a type of ERP (E
 
 Tutorial used attached:
 https://colab.research.google.com/drive/1B7gUs6zfn6kRaNnlBlA_76WKNR8orzrG
+https://hu-neuro-pipeline.readthedocs.io/en/latest/index.html 
 
 
 
