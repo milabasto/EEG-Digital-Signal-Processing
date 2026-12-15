@@ -1,4 +1,4 @@
-# EEG Digital Signal Processing Project with MNE-Python Tutorial
+# EEG Digital Signal Processing Project with Tutorial
 
 
 In this project, my goal was to learn how preprocessing works in EEG data of brainwave recordings. The goal of preprocessing is to clean the EEG signal before analyzing. EEG signals are extremely sensitive and so recordings contain large amounts of noise and interference called artifacts. I used existing neuroscience libraries and an open source EEG Analysis course to implement this. For software, I utilized Python as the main programming language. I also worked with MNE-Python which is an open source library that is designed to process neuroimaging data. 
