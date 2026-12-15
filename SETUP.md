@@ -1,4 +1,4 @@
-# Setup Instructions 
+# Setup Instructions - Uploaded Tutorial
 
 Follow these steps to get everything installed. 
 
