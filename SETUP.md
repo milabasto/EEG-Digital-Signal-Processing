@@ -1,6 +1,6 @@
-# Setup Instructions 🛠️
+# Setup Instructions 
 
-Follow these steps to get everything installed. Don't worry if you're new to this - just copy and paste the commands!
+Follow these steps to get everything installed. 
 
 ## Step 1: Install Python (if you haven't already)
 Go to https://www.python.org/downloads/ and download Python 3.10 or newer.
@@ -49,7 +49,7 @@ Type this to check it worked:
 python -c "import mne; print('Success! MNE installed')"
 ```
 
-If you see "Success! MNE installed" - you're done! ✅
+If you see "Success! MNE installed" - you're done! 
 
 ## Troubleshooting
 - **Command not found?** Make sure you're in the EEG-Project folder (type `pwd` to check)
