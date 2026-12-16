@@ -1,5 +1,8 @@
 # EEG Digital Signal Processing Project
 
+<img width="1182" height="666" alt="Screenshot 2026-12-16 132606" src="https://github.com/user-attachments/assets/c7c2630c-7465-42f7-8795-0afba83dd5dd" />
+
+
 My goal was to learn how preprocessing works in EEG data of brainwave recordings. Attached is my presentation below:
 https://docs.google.com/presentation/d/1ofACyM2hPDrHVCqYxVyvKI8HHSWYTpWl1ueejXSIEMc/edit?slide=id.p#slide=id.p 
 
