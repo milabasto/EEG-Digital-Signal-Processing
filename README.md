@@ -1,4 +1,4 @@
-# EEG Digital Signal Processing Project
+# MNE-Python
 
 <img width="1182" height="666" alt="Screenshot 2026-12-16 132606" src="https://github.com/user-attachments/assets/c7c2630c-7465-42f7-8795-0afba83dd5dd" />
 
